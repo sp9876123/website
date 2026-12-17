@@ -1,0 +1,244 @@
+{
+  "lang": "pl",
+  "locale": "pl_PL",
+  "ui": {
+    "nav": {"home": "Start", "services": "Usługi", "approach": "Podejście", "about": "O nas", "projects": "Projekty", "contact": "Kontakt"},
+    "nav_short": {"home": "Start", "services": "Usługi", "approach": "Podejście", "about": "O nas", "projects": "Projekty", "contact": "Kontakt"},
+    "lang_switch_label": "English",
+    "lang_switch_aria": "Switch to English version",
+    "menu": "Menu",
+    "close": "Zamknij",
+    "skip": "Przejdź do treści",
+    "read_more": "Czytaj dalej",
+    "client": "Klient",
+    "challenge": "Wyzwanie",
+    "what_we_did": "Co zrobiliśmy",
+    "outcome": "Efekt",
+    "results": "Wyniki",
+    "source": "Źródło",
+    "label_who": "Kim jesteśmy",
+    "label_why": "Dlaczego to ważne",
+    "label_how": "Jak pracujemy",
+    "label_what": "Co robimy",
+    "label_toolkit": "Narzędzia zaangażowania",
+    "label_clients": "Doświadczenie",
+    "label_work": "Wybrane projekty",
+    "label_principles": "Nasze zasady",
+    "label_practice": "W praktyce",
+    "label_story": "Nasza historia",
+    "label_team": "Zespół",
+    "label_reasons": "Dlaczego Loyartis",
+    "label_cases": "Case studies",
+    "label_services": "Usługi",
+    "footer_tagline": "Programy lojalnościowe i doświadczenia klientów, które ludzie lubią.",
+    "footer_nav": "Strony",
+    "footer_contact": "Kontakt",
+    "privacy": "Polityka prywatności",
+    "cookie_settings": "Ustawienia cookies",
+    "rights": "Wszelkie prawa zastrzeżone.",
+    "cookie": {
+      "title": "Cookies, uczciwie",
+      "text": "Używamy niezbędnych plików cookie, żeby strona działała. Za Twoją zgodą chcielibyśmy też używać analitycznych plików cookie (Google Analytics), żeby wiedzieć, jak korzystasz ze strony. Zdanie możesz zmienić w każdej chwili.",
+      "accept": "Akceptuję wszystkie",
+      "reject": "Tylko niezbędne",
+      "settings": "Ustawienia",
+      "save": "Zapisz wybór",
+      "necessary": "Niezbędne",
+      "necessary_desc": "Zapamiętują język i Twoje wybory dotyczące cookies. Zawsze włączone.",
+      "analytics": "Analityczne",
+      "analytics_desc": "Anonimowe statystyki odwiedzin (Google Analytics 4). Tylko za Twoją zgodą.",
+      "policy": "Przeczytaj politykę prywatności"
+    },
+    "form_required": "wymagane",
+    "form_mail_note": "Wysłanie otworzy Twój program pocztowy z gotową wiadomością do info@loyartis.com."
+  },
+  "pages": {
+    "home": {"title": "Loyartis – programy lojalnościowe i doświadczenia klientów, które ludzie lubią", "description": "Projektujemy i rozwijamy programy lojalnościowe, kampanie i doświadczenia klientów oparte na danych i AI. Strategia i wdrożenie w jednym zespole. Porozmawiajmy."},
+    "services": {"title": "Usługi – strategia lojalnościowa, AI w marketingu, kampanie | Loyartis", "description": "Strategia i projekt programów lojalnościowych, AI w marketingu, kampanie i promocje, business case’y i analityka klientów. Zobacz, jak możemy pomóc."},
+    "approach": {"title": "Nasze podejście do lojalności i doświadczeń klientów | Loyartis", "description": "Zasady, którymi kierujemy się w każdym projekcie: ludzie przed punktami, dane z empatią, odwaga testowania i myślenie długoterminowe."},
+    "about": {"title": "O nas – zespół Loyartis | Eksperci od lojalności i CX", "description": "Poznaj Loyartis: marketerów, konsultantów i inżynierów, którzy od lat budują programy lojalnościowe i relacje z klientami."},
+    "projects": {"title": "Projekty i wyniki – case studies | Loyartis", "description": "Zobacz, jak pomagamy markom budować lojalność: programy, kampanie i wdrożenia z konkretnymi wynikami."},
+    "contact": {"title": "Kontakt | Loyartis", "description": "Porozmawiajmy o Twoim programie lojalnościowym, kampanii lub pomyśle. Napisz na info@loyartis.com."},
+    "privacy": {"title": "Polityka prywatności i cookies | Loyartis", "description": "Jak Loyartis przetwarza dane osobowe i pliki cookie na tej stronie."}
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "Insight. Execution. Devotion.",
+      "headline": "Budujemy lojalność, którą klienci czują",
+      "sub": "Łączymy sztukę tworzenia świetnych doświadczeń z nauką o danych i AI. Dzięki temu Twoja marka zyskuje prawdziwych fanów, a Twój biznes zwrot, który da się zmierzyć.",
+      "cta1": "Porozmawiajmy o Twoim projekcie", "cta1_link": "contact",
+      "cta2": "Zobacz nasze projekty", "cta2_link": "projects"
+    },
+    "intro": {
+      "headline": "Lojalność to coś więcej niż punkty",
+      "body": "Jesteśmy doświadczonym zespołem marketerów, konsultantów zarządczych, inżynierów i ekspertów od zarządzania usługami. Od lat pomagamy markom projektować programy lojalnościowe i doświadczenia klientów, które działają zarówno dla ludzi, jak i dla wyników firmy. Dziś wnosimy do projektów AI, marketing oparty na danych i nowe modele biznesowe, ale każdy projekt nadal zaczynamy od jednego prostego pytania: co sprawi, że Twój klient poczuje się naprawdę doceniony?",
+      "proof": [
+        {"value": "20+", "label": "lat projektowania i wdrażania programów lojalnościowych"},
+        {"value": "40+", "label": "globalnych i regionalnych marek, którym doradzali nasi konsultanci"},
+        {"value": "B2C + B2B", "label": "programy dla konsumentów, partnerów, kanałów sprzedaży i pracowników"},
+        {"value": "4", "label": "regiony: Europa, Bliski Wschód, Azja i Ameryka Północna"}
+      ]
+    },
+    "stats": {
+      "headline": "Osobista, angażująca lojalność się opłaca",
+      "sub": "Wiele programów wygląda podobnie i opiera się na rabatach. Te, które są osobiste i ciągle czymś zaskakują uczestników, zarabiają znacznie więcej.",
+      "items": [
+        {"value": "+200%", "label": "ROI, gdy 25% budżetu masowych promocji przesunie się na spersonalizowane oferty", "source": "BCG, 2021"},
+        {"value": "+110%", "label": "większa szansa, że klient doda produkty do koszyka, gdy doświadczenie jest mocno spersonalizowane", "source": "Think with Google"},
+        {"value": "2×", "label": "wyższe wydatki: 70% klientów zaangażowanych emocjonalnie wydaje nawet dwa razy więcej", "source": "Capgemini"}
+      ]
+    },
+    "process": {
+      "headline": "Od pierwszego pomysłu do realnych wyników, z jednym zespołem",
+      "sub": "Bez przekazywania projektu z rąk do rąk. Ci sami ludzie, którzy tworzą z Tobą strategię, pomagają ją wdrożyć i rozwijać.",
+      "steps": [
+        {"title": "Rozumiemy", "body": "Słuchamy Twoich klientów i Twojego zespołu, analizujemy dane i rynek. Szukamy momentów, w których relacja z klientem może być lepsza."},
+        {"title": "Projektujemy", "body": "Kształtujemy propozycję wartości, mechanikę programu, ścieżki komunikacji i business case. Tak, żeby przekonać zarząd i zachwycić klientów."},
+        {"title": "Wdrażamy", "body": "Pomagamy wybrać technologię, przygotować procesy i ludzi, a potem krok po kroku przeprowadzamy Cię przez start. Wszystko testujemy, zanim zobaczą to klienci."},
+        {"title": "Rozwijamy", "body": "Mierzymy, wyciągamy wnioski i stale ulepszamy program dzięki AI, nowym kanałom i świeżym pomysłom. Dobry program nigdy nie jest „skończony”."}
+      ],
+      "cta": "Poznaj nasze podejście", "cta_link": "approach"
+    },
+    "services": {
+      "headline": "Jak możemy pomóc",
+      "sub": "Od kompletnej strategii po jedno konkretne wyzwanie. Zakres dopasowujemy do tego, czego naprawdę potrzebujesz.",
+      "cards": [
+        {"title": "Strategia i projekt programu lojalnościowego", "body": "Tworzymy lub odświeżamy propozycję wartości Twojego programu tak, żeby była jasna dla klientów i opłacalna dla Twojego biznesu.", "link": "services#loyalty-strategy"},
+        {"title": "AI w marketingu", "body": "Pomagamy wykorzystać uczenie maszynowe i automatyzację do personalizacji na dużą skalę. Praktycznie i bez technologii dla samej technologii.", "link": "services#ai-in-marketing"},
+        {"title": "Kampanie, promocje i grywalizacja", "body": "Planujemy kampanie i promocje, które docierają do właściwych osób i przekładają się na reakcję, konwersję i wzrost.", "link": "services#campaigns-and-promotions"},
+        {"title": "Business case programu lojalnościowego", "body": "Budujemy prognozy i scenariusze KPI, które pomagają przekonać interesariuszy i zdobyć finansowanie.", "link": "services#business-case"},
+        {"title": "Badania i analityka klientów", "body": "Sprawdzamy, czego naprawdę chcą Twoi klienci, i zamieniamy dane w segmenty, dashboardy i decyzje.", "link": "services#research-and-analytics"}
+      ],
+      "cta": "Zobacz wszystkie usługi", "cta_link": "services"
+    },
+    "toolkit": {
+      "headline": "Niech zostawanie z marką będzie przyjemnością",
+      "sub": "Dzisiejsza lojalność to połączenie danych, personalizacji, zabawy i AI. Pomagamy dobrać właściwe składniki i sprawić, żeby działały razem.",
+      "items": [
+        {"title": "Zabawa", "body": "Wyzwania, natychmiastowe wygrane, quizy i loterie, które dają klientom powód, żeby zajrzeć, i uśmiech, kiedy już to zrobią."},
+        {"title": "Personalizacja", "body": "Oferty, nagrody i komunikaty dopasowane do każdego klienta, oparte na segmentach, które zmieniają się razem z jego zachowaniem."},
+        {"title": "Partnerstwa", "body": "Nagrody partnerskie i programy koalicyjne, które dają uczestnikom więcej, nie zwiększając Twoich kosztów."}
+      ]
+    },
+    "logos": {
+      "headline": "Zaufały nam wiodące marki",
+      "sub": "Nasi konsultanci zbudowali programy konsumenckie i partnerskie dla globalnych i regionalnych marek w Europie, na Bliskim Wschodzie, w Azji i Ameryce Północnej.",
+      "groups": [
+        {"title": "Programy lojalnościowe B2C", "logos": ["Alshaya Group", "adidas", "Lee Wrangler", "Carrefour", "Costa Coffee", "Leroy Merlin", "METRO Group", "Shell", "Heathrow (LHR)", "KOMFORT", "ADNOC", "Hudson’s Bay", "ENOC", "BMW Group Financial Services", "ExxonMobil"]},
+        {"title": "Programy B2B", "logos": ["Coca-Cola", "Pepsi", "Heineken", "Michelin", "BMW", "Bosch Service"]}
+      ]
+    },
+    "featured": {
+      "headline": "Projekty, z których jesteśmy dumni",
+      "cards": [
+        {"client": "Leroy Merlin", "headline": "Nowa lojalność B2C i B2B za jednym podejściem", "body": "Nowe koncepcje konsumenckiego programu DOM i programu PRO dla profesjonalistów, każda z wieloletnim business case’em i harmonogramem wdrożenia.", "link": "projects#leroy-merlin", "img": "family-grocery.jpg"},
+        {"client": "METRO", "headline": "250% ROI z kampanii partnerskiej kilku marek", "body": "Propozycja wartości programu lojalnościowego dla całej grupy oraz kampania z BP, która przyniosła 70 000 nowych uczestników.", "link": "projects#metro", "img": "checkout-card.jpg"},
+        {"client": "KOMFORT", "headline": "Dowód dla zarządu, że lojalność się opłaca", "body": "Oparte na faktach uzasadnienie dalszych inwestycji w lojalność i katalog KPI z benchmarkami do zarządzania programem.", "link": "projects#komfort", "img": "whiteboard.jpg"}
+      ],
+      "cta": "Zobacz nasze projekty", "cta_link": "projects"
+    },
+    "closing": {
+      "headline": "Masz pomysł? Albo tylko przeczucie, że może być lepiej?",
+      "body": "Napisz do nas. Pierwsza rozmowa do niczego nie zobowiązuje, a najczęściej kończy się jasnym kolejnym krokiem.",
+      "cta": "Porozmawiajmy", "cta_link": "contact"
+    }
+  },
+  "services": {
+    "hero": {"headline": "Usługi dopasowane do Twojego wyzwania", "sub": "Czasem potrzebujesz całej strategii od zera. Czasem świeżego spojrzenia na jeden element. Chętnie pomożemy w obu przypadkach."},
+    "items": [
+      {"id": "loyalty-strategy", "title": "Strategia i projekt programu lojalnościowego", "headline": "Program, który ma sens dla klientów i dla biznesu", "body": "Pomagamy zdefiniować lub odświeżyć propozycję wartości Twojego programu: dla kogo jest, co daje i dlaczego warto do niego dołączyć. Projektujemy mechanikę, poziomy, nagrody i komunikację, a także model operacyjny i technologiczny, który za nimi stoi.", "list_title": "Co dostajesz", "list": ["propozycja wartości i koncepcja programu", "mechanika: zbieranie i wymiana punktów, poziomy, benefity", "mapa ścieżki uczestnika i kluczowe momenty", "rekomendacje technologii i partnerów"], "cta": "Zaprojektujmy Twój program"},
+      {"id": "ai-in-marketing", "title": "AI w marketingu", "headline": "Personalizacja na dużą skalę, bez magicznych sztuczek i bez chaosu", "body": "AI może sprawić, że każdy klient dostanie ofertę, która do niego pasuje. Pomagamy wybrać zastosowania, które zwrócą się najszybciej, przygotować dane i zespoły, a potem krok po kroku wdrożyć uczenie maszynowe i automatyzację.", "list_title": "Przykładowe zastosowania", "list": ["rekomendacje ofert i nagród dla każdego klienta", "przewidywanie odejść klientów i wczesna reakcja", "dynamiczna segmentacja, która zmienia się razem z zachowaniem klientów", "automatyzacja kampanii i testów"], "cta": "Sprawdź, gdzie AI pomoże Ci najbardziej"},
+      {"id": "campaigns-and-promotions", "title": "Kampanie, promocje i grywalizacja", "headline": "Kampanie, w których ludzie naprawdę chcą wziąć udział", "body": "Planujemy kampanie i promocje od początku do końca: od wyboru odbiorców, przez mechanikę i komunikację, po pomiar wyników. Lubimy odrobinę zabawy: wyzwania, konkursy i nagrody, dzięki którym czas spędzony z Twoją marką jest po prostu przyjemny.", "list_title": "W zakresie", "list": ["grupy docelowe i ścieżki kontaktu", "mechaniki promocji, konkursów i loterii", "grywalizacja w Twojej aplikacji i programie", "plan pomiaru: reakcja, konwersja, sprzedaż przyrostowa"], "cta": "Zaplanujmy Twoją kampanię"},
+      {"id": "business-case", "title": "Business case programu lojalnościowego", "headline": "Liczby, które przekonają zarząd", "body": "Dobry pomysł potrzebuje solidnego uzasadnienia. Budujemy model finansowy Twojego programu: prognozy, koszty, scenariusze KPI i analizę wrażliwości. Dzięki temu rozmowa o budżecie opiera się na faktach, a nie na przeczuciu.", "list_title": "W zakresie", "list": ["model przychodów i kosztów programu", "scenariusze: ostrożny, bazowy i ambitny", "KPI i plan pomiaru", "prezentacja dla interesariuszy"], "cta": "Policzmy to razem"},
+      {"id": "research-and-analytics", "title": "Badania i analityka klientów", "headline": "Przestań zgadywać. Zapytaj, a potem zmierz.", "body": "Łączymy rozmowy z klientami, ankiety i dane transakcyjne, żeby zrozumieć, co naprawdę buduje lojalność. Wnioski zamieniamy w segmenty, dashboardy i rekomendacje, z których Twój zespół korzysta na co dzień.", "list_title": "", "list": [], "cta": "Poznajmy Twoich klientów"},
+      {"id": "technology-and-launch", "title": "Wybór technologii i testy przed startem", "headline": "Spokojny start bez niespodzianek", "body": "Pomagamy wybrać platformę, spisać wymagania i sprawdzić, czy systemy i procesy działają tak, jak powinny, zarówno dla Twojego zespołu, jak i dla klientów. Przed startem przechodzimy krok po kroku każdą ścieżkę.", "list_title": "", "list": [], "cta": "Porozmawiajmy o Twoim wdrożeniu"}
+    ],
+    "closing": {"headline": "Nie wiesz, od czego zacząć?", "body": "To zupełnie normalne. Powiedz nam, w jakim miejscu jesteś, a razem wybierzemy najlepszy pierwszy krok.", "cta": "Skontaktuj się z nami", "cta_link": "contact"}
+  },
+  "approach": {
+    "hero": {"headline": "Zasady, którymi naprawdę się kierujemy", "sub": "To nie są hasła do prezentacji. Tak podejmujemy decyzje w każdym projekcie."},
+    "principles": {
+      "headline": "Pięć zasad, które stoją za każdym projektem",
+      "items": [
+        {"title": "Ludzie przed punktami", "body": "Punkty, rabaty i poziomy to tylko narzędzia. Zaczynamy od emocji i potrzeb ludzi, a dopiero potem wybieramy mechanikę."},
+        {"title": "Dane z empatią", "body": "Kochamy dane i AI, ale używamy ich, żeby lepiej rozumieć klientów, a nie zasypywać ich komunikatami."},
+        {"title": "Najpierw wartość, potem oczekiwania", "body": "Lojalności nie da się kupić. Marka, która pierwsza daje coś wartościowego, zdobywa zaufanie i zgodę na dłuższą relację."},
+        {"title": "Odwaga testowania", "body": "Innowacja to nie jeden wielki projekt. To seria małych, mądrych eksperymentów, z których szybko wyciągamy wnioski."},
+        {"title": "Prostota wygrywa", "body": "Jeśli program trzeba długo tłumaczyć, coś jest nie tak. Projektujemy tak, żeby korzyści były jasne w kilka sekund."}
+      ]
+    },
+    "practice": {
+      "headline": "Jak to wygląda w praktyce",
+      "items": [
+        {"title": "Myślimy latami, nie kampaniami", "body": "Budujemy programy, które rosną razem z Twoją marką, a nie działania, które kończą się razem z budżetem."},
+        {"title": "Projektujemy razem z Twoimi klientami", "body": "Zapraszamy uczestników programu do testów i rozmów. Ich głos często wskazuje najlepsze pomysły."},
+        {"title": "Wybieramy kanały, które ludzie już lubią", "body": "Aplikacja, SMS, e-mail czy komunikator: liczy się to, gdzie naprawdę są Twoi klienci, a nie to, co akurat jest modne."},
+        {"title": "Jeden zespół od strategii do wyników", "body": "Rozmawiasz bezpośrednio z osobami, które wykonują pracę. Bez warstw pośredników i bez gubienia informacji po drodze."}
+      ]
+    },
+    "closing": {"headline": "Brzmi jak sposób pracy, który lubisz?", "body": "", "cta": "Spotkajmy się", "cta_link": "contact"}
+  },
+  "about": {
+    "hero": {"headline": "Ludzie, którzy lubią, kiedy klienci wracają", "sub": "Jesteśmy małym, doświadczonym zespołem, dlatego na każdym etapie jesteśmy blisko Twojego projektu."},
+    "story": {"headline": "Nasza historia", "body": "Loyartis powstało z prostego przekonania: ludzie naprawdę wiążą się z marką dopiero wtedy, gdy reprezentuje ona coś, co jest dla nich ważne, i daje im poczucie przynależności."},
+    "team": {
+      "headline": "Zespół",
+      "people": [
+        {"name": "Marcin Sobek", "role": "Założyciel", "body": "Marcin od ponad 20 lat projektuje i wdraża programy lojalnościowe, motywacyjne i CRM, od strategii, przez wdrożenie, po codzienne prowadzenie programów. Pracował bezpośrednio z ponad 40 globalnymi i regionalnymi markami w Europie, na Bliskim Wschodzie, w Azji i Ameryce Północnej, przy programach dla konsumentów, a także dla partnerów, sieci sprzedaży i pracowników. Wśród jego klientów są Leroy Merlin, METRO Group, KOMFORT, Carrefour, adidas, Shell, Costa Coffee, Heathrow, ADNOC, Coca-Cola, Heineken i BMW. Przeprojektował programy DOM i PRO w Leroy Merlin, pomógł METRO wdrożyć globalną propozycję wartości programu lojalnościowego, w tym kampanię partnerską z ROI 250%, a zarządowi KOMFORT dał business case dla dalszych inwestycji w lojalność. Dziś pomaga też markom wykorzystywać AI i analitykę klientów w programach, zawsze z business case’em za każdym pomysłem.", "linkedin": ""}
+      ]
+    },
+    "why": {
+      "headline": "Pięć powodów, dla których klienci wybierają Loyartis",
+      "items": [
+        {"title": "Seniorzy od początku do końca", "body": "Osoby, które ustalają z Tobą zakres projektu, są tymi, które go realizują. Bez przekazywania pracy juniorom."},
+        {"title": "Benchmarki z ponad 40 marek", "body": "Nasze rekomendacje opierają się na programach, które nasi konsultanci zbudowali i prowadzili, a nie na teorii."},
+        {"title": "Business case za każdym pomysłem", "body": "Zanim zainwestujesz, modelujemy efekty lojalnościowe, koszty i ROI na Twoich danych."},
+        {"title": "Niezależna wiedza o martech", "body": "Mówimy językiem IT, piszemy wymagania i pomagamy wybrać oraz wdrożyć właściwą platformę."},
+        {"title": "Dane i AI od pierwszego dnia", "body": "Segmentacja, personalizacja i grupy kontrolne od samego początku, dzięki czemu efekty są mierzone, a nie zakładane."}
+      ]
+    },
+    "closing": {"headline": "Chętnie poznamy Twoją historię", "body": "", "cta": "Umów rozmowę", "cta_link": "contact"}
+  },
+  "projects": {
+    "hero": {"headline": "Prawdziwe projekty, prawdziwe liczby", "sub": "Kilka programów, które pomogli kształtować nasi konsultanci, od wielkopowierzchniowych marketów budowlanych po globalny handel hurtowy."},
+    "cases": [
+      {"id": "leroy-merlin", "client_name": "Leroy Merlin", "title": "Nowa lojalność B2C i B2B za jednym podejściem", "client": "Sieć marketów budowlanych z 70 sklepami w Polsce, część francuskiej grupy ADEO.", "img": "family-grocery.jpg",
+       "challenge": ["Wyjście z jednego z niewielu płatnych programów lojalnościowych na polskim rynku.", "Nowe spojrzenie na propozycję wartości i organizację dwóch programów: DOM dla konsumentów i PRO dla profesjonalistów.", "Wsparcie cyfrowej transformacji punktów styku marki z klientem."],
+       "did": ["Przegląd kondycji obu programów: KPI na tle benchmarków branżowych i ich wpływ na wyniki finansowe.", "Nowa koncepcja programu DOM i zmiany w PRO, w tym ścieżki klienta.", "Wieloletni business case dla każdego programu i wymagania wobec docelowej technologii.", "Harmonogram wdrożenia, role i szkolenia."],
+       "outcome": "Gotowe do decyzji koncepcje obu programów, każda poparta wieloletnim business case’em i harmonogramem wdrożenia.", "results": []},
+      {"id": "metro", "client_name": "METRO", "title": "Globalna propozycja wartości i kampania partnerska z ROI 250%", "client": "Globalna grupa handlu hurtowego i detalicznego (METRO, real, MediaMarkt) z około 2000 placówek w 30 krajach.", "img": "checkout-card.jpg",
+       "challenge": ["Podniesienie poziomu lokalnych programów CRM dzięki uporządkowanemu podejściu dla całej grupy.", "Wzbogacenie programu lojalnościowego o usługi dodane i partnerstwa z markami konsumenckimi."],
+       "did": ["Globalne badanie klientów, żeby sprawdzić, co naprawdę buduje przywiązanie do marki.", "Zaprojektowanie i przetestowanie usług dodanych oraz modeli partnerstw.", "Wsparcie wdrożenia globalnego programu lojalnościowego na nowych rynkach w Europie i Azji.", "Plany działań dla poszczególnych rynków.", "Kampania kilku marek ze stacjami BP: kupony mnożące punkty wydawane w punkcie sprzedaży i w aplikacji mobilnej."],
+       "outcome": "", "results": [{"value": "70 000", "label": "nowych rejestracji w programie"}, {"value": "15%", "label": "aktywacji ofert"}, {"value": "250%", "label": "ROI dla sieci hipermarketów real"}]},
+      {"id": "komfort", "client_name": "KOMFORT", "title": "Dowód dla zarządu, że lojalność się opłaca", "client": "Polska sieć z wyposażeniem wnętrz i materiałami wykończeniowymi: 150 salonów i silna obecność online.", "img": "whiteboard.jpg",
+       "challenge": ["Zarząd potrzebował biznesowego uzasadnienia dalszych inwestycji w lojalność i marketing spersonalizowany.", "Wyostrzenie propozycji wartości programu dla klientów.", "Przejście na w pełni omnichannelowe doświadczenie klienta.", "Pomoc marketerom w pełnym wykorzystaniu segmentacji."],
+       "did": ["Kompleksowy przegląd kondycji programu, w tym jego wpływu na wyniki finansowe.", "Zmiany w modelu biznesowym programu nastawione na wyższą rentowność sprzedaży.", "Katalog KPI dla CRM i programu lojalnościowego z benchmarkami.", "Szkolenie z segmentacji dla zespołu marketingu."],
+       "outcome": "Oparte na faktach uzasadnienie dla zarządu dalszych inwestycji w lojalność oraz katalog KPI z benchmarkami do zarządzania programem.", "results": []}
+    ],
+    "closing": {"headline": "Chcesz, żeby Twój program był naszą kolejną historią?", "body": "", "cta": "Porozmawiajmy", "cta_link": "contact"}
+  },
+  "contact": {
+    "hero": {"headline": "Porozmawiajmy", "sub": "Opowiedz nam, nad czym pracujesz. Odezwiemy się."},
+    "form": {
+      "name": "Imię i nazwisko", "company": "Firma", "email": "E-mail", "phone": "Telefon (opcjonalnie)",
+      "topic": "W czym możemy pomóc?", "topic_placeholder": "Wybierz temat",
+      "topics": ["Program lojalnościowy", "AI w marketingu", "Kampania / promocja", "Business case", "Program partnerski B2B", "Inne"],
+      "message": "Wiadomość", "submit": "Wyślij wiadomość",
+      "thanks": "Dziękujemy za wiadomość! Wkrótce się odezwiemy.",
+      "subject": "Zapytanie ze strony"
+    },
+    "details": {"headline": "Dane kontaktowe", "email_label": "E-mail", "phone_label": "Telefon", "linkedin_label": "LinkedIn", "linkedin_text": "Loyartis"}
+  },
+  "privacy": {
+    "headline": "Polityka prywatności i cookies",
+    "draft_note": "Wersja robocza – do przeglądu i uzupełnienia przed publikacją strony.",
+    "sections": [
+      {"title": "Kim jesteśmy", "body": "Tę stronę prowadzi Loyartis Consulting. Jeśli masz pytania dotyczące swoich danych, napisz na info@loyartis.com."},
+      {"title": "Dane, które nam przesyłasz", "body": "Gdy się z nami kontaktujesz, używamy Twojego imienia i nazwiska, firmy, e-maila, telefonu i treści wiadomości wyłącznie po to, żeby odpowiedzieć na zapytanie i kontynuować rozmowę. Nie sprzedajemy Twoich danych."},
+      {"title": "Pliki cookie, których używamy", "body": "Niezbędne: zapisujemy w Twojej przeglądarce wybrany język i Twoje decyzje dotyczące cookies. Są zawsze włączone, bo bez nich strona nie działa tak, jak oczekujesz. Analityczne: tylko za Twoją zgodą używamy Google Analytics 4, żeby liczyć odwiedziny i sprawdzać, które strony są przydatne. Do momentu wyrażenia zgody Google Analytics w ogóle się nie ładuje."},
+      {"title": "Zmiana decyzji", "body": "Zgodę możesz w każdej chwili zmienić lub wycofać przez link „Ustawienia cookies” na dole każdej strony."},
+      {"title": "Twoje prawa", "body": "Zgodnie z RODO masz prawo dostępu do swoich danych, ich sprostowania i usunięcia, ograniczenia lub sprzeciwu wobec przetwarzania, a także prawo do wniesienia skargi do Prezesa Urzędu Ochrony Danych Osobowych (UODO)."}
+    ]
+  },
+  "company": {"name": "Loyartis Consulting", "email": "info@loyartis.com", "phone": "+48 668 812 896", "phone_href": "+48668812896", "linkedin": "https://www.linkedin.com/company/loyartis/", "tagline": "Insight. Execution. Devotion."}
+}
