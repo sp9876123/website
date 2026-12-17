@@ -11,6 +11,8 @@ designs on one shared content base, so the team can pick one design to take forw
 
 `docs/index.html` is a small chooser page that links to all three.
 
+**Live preview:** <https://sp9876123.github.io/website/> (GitHub Pages, published from `main` → `/docs`).
+
 Every variant has the same pages: Home, Services, Our approach, About us, Projects, Contact and a
 Privacy & cookie policy, in both languages (7 pages × 2 languages × 3 variants = 42 pages).
 
