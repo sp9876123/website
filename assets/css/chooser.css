@@ -17,5 +17,5 @@ h1 { font-size: clamp(36px, 6vw, 72px); font-weight: 500; letter-spacing: -.04em
 .choice--a { background: #fff; } .choice--a .choice__langs { border-top: 1px solid #eee; }
 .choice--b { background: #0b1533; color: #f3f5fb; } .choice--b .choice__l { font-family: "Instrument Serif", serif; font-style: italic; }
 .choice--b .choice__langs { border-top: 1px solid rgba(255,255,255,.12); }
-.choice--c { background: #0a0a0a; color: #f2f2f2; } .choice--c .choice__l { font-family: "Inter", sans-serif; font-weight: 300; }
-.choice--c .choice__langs { border-top: 1px solid rgba(255,255,255,.1); }
+.choice--c { background: linear-gradient(140deg, #fff1e6 0%, #f4f6fc 50%, #e7eeff 100%); color: #1f274c; } .choice--c .choice__l { font-family: "Inter", sans-serif; font-weight: 400; color: #e0262f; }
+.choice--c .choice__langs { border-top: 1px solid rgba(31,39,76,.1); }

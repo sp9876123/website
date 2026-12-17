@@ -49,8 +49,9 @@ Regenerate with `python scripts/make_icons.py`.
 
 Mobile-first CSS with breakpoints at 640, 960 and 1200 px. Below 960 px the navigation becomes a
 full-screen menu behind a round menu button. Headline sizes use `clamp()`, so they scale smoothly
-with the screen width. Animations are switched off for visitors who ask their system for reduced
-motion.
+with the screen width. Photos reveal with a wipe and a black-and-white to colour tone shift when they scroll into view,
+large photos have a light parallax, and headings slide in (all in `site.js` + `base.css`).
+Animations are switched off for visitors who ask their system for reduced motion.
 
 ## Cookies and Google Analytics 4
 

@@ -7,11 +7,11 @@ Date: 17 December 2026
 Three complete design variants of the new Loyartis website, built on one shared content base taken
 from the copy document "Loyartis – website copy" (English and Polish versions):
 
-| | Variant A – Light & Bold | Variant B – Navy & Serif | Variant C – Dark Minimal |
+| | Variant A – Light & Bold | Variant B – Navy & Serif | Variant C – Fresh & Optimistic |
 |---|---|---|---|
-| Feel | Bright, photographic, energetic | Corporate-consulting, confident | Calm, premium, studio-like |
-| Typography | Inter Tight, very large, tight spacing | DM Sans Light + Instrument Serif italic accents | Inter Light, two tones of grey |
-| Signature elements | Full-screen photo hero with "Insight. Execution. Devotion.", floating pill menu, red accent tile | Arched photo frame, animated line art, light/dark section rhythm | Text that lights up while you scroll, monochrome photos, bobbing brand dots |
+| Feel | Bright, photographic, energetic | Corporate-consulting, confident | Light, cheerful, optimistic |
+| Typography | Inter Tight, very large, tight spacing | DM Sans Light + Instrument Serif italic accents | Inter, navy with red accent words |
+| Signature elements | Full-screen photo hero with "Insight. Execution. Devotion.", floating pill menu, red accent tile | Arched photo frame, animated line art, light/dark section rhythm | Loyartis blue-grey background (#F4F6FC), drifting colour glows, colour-coded stats and icons, text that lights up while you scroll |
 
 Each variant has seven pages in both languages: Home, Services (with anchors per service), Our
 approach, About us, Projects (three case studies), Contact (form + details) and Privacy & cookie
@@ -129,12 +129,25 @@ Technical:
 - Set `site_url` in `config.json` once the domain is known (enables canonical/hreflang SEO tags).
 - Privacy & cookie policy text is a draft for legal review.
 
+## Revision 2 (17 December 2026)
+
+- Variant C redesigned: the loyartis.com background colour as the main canvas, optimistic accent
+  colours (red, sun yellow, sky blue, mint) and full-colour photography.
+- Less space between sections in all three variants (roughly a third less).
+- New animations in all three variants:
+  - Photos wipe in as you scroll to them and shift from black-and-white to full colour.
+  - Hero photos fade in from muted tones and move with a gentle parallax.
+  - Section headings slide in.
+  - All motion is switched off for visitors who ask their system for reduced motion.
+- Re-checked: all automated checks pass; all 42 pages fit a 375px phone screen without sideways
+  scrolling; visual review at phone, tablet and 1280px desktop widths.
+
 ## Recommendation
 
 All three variants are complete and on equal footing, so the choice is about brand feel:
 - **A** is the warmest and most human. It fits the copy's "friendly, inviting, warm" tone best.
 - **B** reads as the most established consultancy.
-- **C** is the most distinctive and premium, but its dark, sparse look is cooler than the brief's tone.
+- **C** is the most cheerful. It reuses the background colour of the current loyartis.com, so it feels closest to the existing brand.
 
 My suggestion is **Variant A**. Elements from the others, such as B's italic accent words, can be
 borrowed into it.

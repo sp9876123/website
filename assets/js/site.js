@@ -40,6 +40,7 @@
   }
 
   /* ---------- reveal on scroll */
+  document.querySelectorAll('.sec__head, .cta, .phero .wrap, .quote, .sec--intro .lead').forEach(function (el) { el.classList.add('reveal'); });
   var items = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window && !reduce) {
     var io = new IntersectionObserver(function (entries) {
@@ -48,6 +49,29 @@
     items.forEach(function (el) { io.observe(el); });
   } else {
     items.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* ---------- photos: wipe-in + tone shift on scroll, parallax on large images */
+  var photos = document.querySelectorAll('.strip__img, .work__fig, .toolkit__fig, .phero__fig, .case__fig');
+  photos.forEach(function (el) { el.classList.add('ph'); });
+  if ('IntersectionObserver' in window && !reduce) {
+    var po = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('ph-in'); po.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.15 });
+    photos.forEach(function (el) { po.observe(el); });
+    var par = document.querySelectorAll('.hero__img, .phero__img, .case__img');
+    var parallax = function () {
+      var vh = window.innerHeight;
+      par.forEach(function (img) {
+        var r = img.getBoundingClientRect();
+        if (r.bottom < -100 || r.top > vh + 100) return;
+        img.style.translate = '0 ' + ((r.top + r.height / 2 - vh / 2) * -0.06).toFixed(1) + 'px';
+      });
+    };
+    window.addEventListener('scroll', parallax, { passive: true });
+    parallax();
+  } else {
+    photos.forEach(function (el) { el.classList.add('ph-in'); });
   }
 
   /* ---------- "lit" paragraphs: words brighten as the paragraph scrolls through the viewport (used by variant C) */

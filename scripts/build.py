@@ -25,8 +25,8 @@ VARIANTS = {
           "desc": "Bright and photographic. Oversized headlines, a floating pill navigation and rounded photo cards."},
     "b": {"name": "Variant B", "label": "Navy & Serif", "theme": "#0b1533",
           "desc": "Deep navy with light sans-serif type and italic serif accents. Confident, corporate-consulting feel."},
-    "c": {"name": "Variant C", "label": "Dark Minimal", "theme": "#0a0a0a",
-          "desc": "Near-black studio look. Sparse layout, muted type that lights up as you scroll, restrained colour."},
+    "c": {"name": "Variant C", "label": "Fresh & Optimistic", "theme": "#f4f6fc",
+          "desc": "The light blue-grey Loyartis canvas with cheerful accent colours, colour photography and text that lights up as you scroll."},
 }
 
 PAGE_IMG = {"services": "workshop-notes.jpg", "approach": "sticky-table.jpg", "about": "sunlit-office.jpg",

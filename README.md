@@ -7,7 +7,7 @@ designs on one shared content base, so the team can pick one design to take forw
 |---|---|---|---|
 | **A – Light & Bold** | White canvas, oversized headlines, floating pill navigation, rounded photo cards | `docs/a/` | `docs/a/pl/` |
 | **B – Navy & Serif** | Deep navy, light sans-serif type with italic serif accents, flowing line art | `docs/b/` | `docs/b/pl/` |
-| **C – Dark Minimal** | Near-black, sparse layout, muted type that lights up while scrolling, monochrome photos | `docs/c/` | `docs/c/pl/` |
+| **C – Fresh & Optimistic** | The light blue-grey Loyartis background, cheerful accent colours, colour photos, text that lights up while scrolling | `docs/c/` | `docs/c/pl/` |
 
 `docs/index.html` is a small chooser page that links to all three.
 
