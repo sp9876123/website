@@ -100,9 +100,12 @@ page (title, summary, link and image), optionally only after someone approves it
 API can do the same, but it needs an approved developer app, so the automation tool is the
 practical choice.
 
-### 2. "Can you …"
+### 2. Can you add cookie support, and how should it be integrated with Google Analytics?
 
-This question was cut off in the brief. Please send the rest and I'll answer it.
+Yes. Cookie support is built in all three variants, with Google Analytics deliberately left
+switched off until you add your Measurement ID. The integration steps are in the section
+"Cookies and Google Analytics – how to integrate" above. Nothing tracks visitors until
+step 2 there is done and a visitor clicks *Accept all*.
 
 ## Open points before going live
 
