@@ -17,7 +17,7 @@ OUT = ROOT / "docs"
 CONFIG = json.loads((ROOT / "config.json").read_text(encoding="utf-8"))
 LANGS = ["en", "pl"]
 PAGES = ["index", "services", "approach", "about", "projects", "contact", "privacy"]
-NAV = ["services", "approach", "about", "projects", "contact"]
+NAV = ["home", "services", "approach", "about", "projects", "contact"]
 PAGE_KEY = {"index": "home"}  # file name -> content key
 
 VARIANTS = {
@@ -137,7 +137,7 @@ def lang_switch(x, cls="lang"):
 def header(x):
     cur = ' aria-current="page"'
     items = "".join(
-        f'<li><a href="{x.href(k)}"{cur if x.page == k else ""}>{e(x.ui["nav_short"][k])}</a></li>'
+        f'<li><a href="{x.href(k)}"{cur if PAGE_KEY.get(x.page, x.page) == k else ""}>{e(x.ui["nav_short"][k])}</a></li>'
         for k in NAV)
     return f"""<header class="hdr" data-hdr>
   <div class="hdr__in">

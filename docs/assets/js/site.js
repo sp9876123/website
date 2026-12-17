@@ -36,7 +36,7 @@
     burger.addEventListener('click', function () { setOpen(burger.getAttribute('aria-expanded') !== 'true'); });
     document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape') setOpen(false); });
     document.querySelectorAll('#site-nav a').forEach(function (a) { a.addEventListener('click', function () { setOpen(false); }); });
-    window.matchMedia('(min-width: 960px)').addEventListener('change', function () { setOpen(false); });
+    window.matchMedia('(min-width: 1100px)').addEventListener('change', function () { setOpen(false); });
   }
 
   /* ---------- reveal on scroll */
